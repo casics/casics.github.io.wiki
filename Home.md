@@ -1,4 +1,4 @@
-## What is this?
+## Explanations
 
 This repository ([github.com/casics/overview](https://github.com/casics/overview)) holds the files used to create the landing page for http://casics.org, which is also the page seen at https://casics.github.io/overview.  The landing page is currently a single page.  This wiki contains notes about the configuration and other meta information about this repository.
 
