@@ -1,7 +1,3 @@
-## Explanations
-
-This repository ([github.com/casics/overview](https://github.com/casics/overview)) holds the files used to create the landing page for http://casics.org, which is also the page seen at https://casics.github.io/overview.  The landing page is currently a single page.  This wiki contains notes about the configuration and other meta information about this repository.
-
 ## Configuration for casics.github.io
 
 To make this repository's contents appear at the address https://casics.github.io/overview, a repository administrator needs to visit the _Settings_ tab in this repo in GitHub and configure the _GitHub Pages_ subsection.  In that section, set the options as follows:
